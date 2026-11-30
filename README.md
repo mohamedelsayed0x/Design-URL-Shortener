@@ -51,3 +51,17 @@ Assuming **100M new Urls/month** and **100:1 read-to-write ratio**
 <p align="center">
   <img src="Capacity%20Estimation2.png" width="600">
 </p>
+
+---
+
+# Part 3: High Level Design (from the HLD reading)
+
+| Component       | Function                                              |
+| --------------- | ----------------------------------------------------- |
+| Users           | Send requests                                         |
+| CDN             | Stores and serves cacheable content close to the user |
+| Load Balancer   | Distributes the load across servers                   |
+| API Gateway     | Routing, authentication, rate limiting                |
+| Backend Servers | Execute business logic                                |
+| Database        | Stores data                                           |
+| Redis           | Temporarily caches the most frequently used links     |
