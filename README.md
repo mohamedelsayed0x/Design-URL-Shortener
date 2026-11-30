@@ -37,3 +37,13 @@
 I want to launch V1 with its core features so customers can start using it and trust it. I will keep these features out of scope for V1 and add them in future versions as part of a subscription-based business model. This will help us generate more business revenue over time.
 
 I will focus on the web version first to reduce development time and effort. This will help us test the product and see if it is successful before supporting mobile devices in future versions.
+
+---
+
+# Part 2: Capacity Estimation
+
+Assuming **100M new Urls/month** and **100:1 read-to-write ratio**
+
+![Capacity Estimation 1](Capacity%20Estimation1.png)
+
+![Capacity Estimation 2](Capacity%20Estimation2.png)
