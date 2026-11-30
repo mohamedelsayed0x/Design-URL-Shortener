@@ -65,3 +65,11 @@ Assuming **100M new Urls/month** and **100:1 read-to-write ratio**
 | Backend Servers | Execute business logic                                |
 | Database        | Stores data                                           |
 | Redis           | Temporarily caches the most frequently used links     |
+
+---
+
+# Part 4: Key Decisions
+
+### SQL or NoSQL for storage, and why?
+
+I'd choose **NoSQL** because the data here is simple, there are no relationships, and it would be faster in this case.
