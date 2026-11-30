@@ -44,6 +44,10 @@ I will focus on the web version first to reduce development time and effort. Thi
 
 Assuming **100M new Urls/month** and **100:1 read-to-write ratio**
 
-![Capacity Estimation 1](Capacity%20Estimation1.png)
+<p align="center">
+  <img src="Capacity%20Estimation1.png" width="600">
+</p>
 
-![Capacity Estimation 2](Capacity%20Estimation2.png)
+<p align="center">
+  <img src="Capacity%20Estimation2.png" width="600">
+</p>
